@@ -1,11 +1,13 @@
-Welcome to the OOP_Ex3 wiki!
+# Welcome to the OOP_Ex3 wiki!
 
-The wiki includes five parts:
+## The wiki includes five parts:
 1. Home - Here you can read about the performance of this project compare to other projects.
 2. NodeData - There you can read about the NodeData class and learn how to use its functions.
 3. DiGraph - There you can read about the DiGraph class and learn how to use its functions.
 4. GraphAlgo - There you can read about the GraphAlgo class and learn how to use its functions.
 5. How To Run - There you can read how to install the libraries and run the project on your own PC.
+
+
 
 
 # Performance Comparison 
@@ -21,6 +23,7 @@ To examine our implementation in this project we had to test and compare our pro
 3. connected_components.
 
 *Note: NetworkX does not include the connected_component function.
+
 
 ## Behind the testing process
 
