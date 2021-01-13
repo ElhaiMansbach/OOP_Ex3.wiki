@@ -1,6 +1,6 @@
-# Welcome to the OOP_Ex3 wiki!
+## Welcome to the OOP_Ex3 wiki!
 
-## The wiki includes five parts:
+### The wiki includes five parts:
 1. Home - Here you can read about the performance of this project compare to other projects.
 2. NodeData - There you can read about the NodeData class and learn how to use its functions.
 3. DiGraph - There you can read about the DiGraph class and learn how to use its functions.
@@ -16,7 +16,7 @@ To examine our implementation in this project we had to test and compare our pro
 2. NetworkX implementation[2].
 
 
-## The functions that have been tested:
+### The functions that have been tested:
 1. Shortest_path.
 2. connected_component*.
 3. connected_components.
@@ -24,7 +24,7 @@ To examine our implementation in this project we had to test and compare our pro
 *Note: NetworkX does not include the connected_component function.
 
 
-## Behind the testing process
+### Behind the testing process:
 
 We loaded six different graphs in JSON format from the data directory and tested those three functions multiple times
 on random inputs, then we calculated the average result of each function of each implementation.
@@ -32,15 +32,15 @@ Then all the data that we collected moved automatically to the chart generator t
 The generator makes six bar chart tables that visualize the data.
 
 
-## Results
+### Results:
 
 ![alt text](https://i.ibb.co/HCWM98s/RESULTS.png)
 
 
-## Conclusions
+### Conclusions:
 
 
-## Tested on:
+### Tested on:
 
 * OS: Microsoft Windows 10 pro
 * RAM Memory: 8GB
@@ -49,7 +49,7 @@ The generator makes six bar chart tables that visualize the data.
 
 
 
-References:
+### References:
 1. https://github.com/Lioo7/OOP_Ex2-Pokmon_game
 2. https://networkx.org/
 3. https://matplotlib.org/
