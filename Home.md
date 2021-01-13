@@ -42,9 +42,9 @@ The generator makes six bar chart tables that visualize the data.
 
 ### Tested on:
 
-* OS: Microsoft Windows 10 pro
-* RAM Memory: 8GB
-* Processor: Intel(R) Core(TM) i7
+* OS: Microsoft Windows 10 pro 64 bit.
+* RAM Memory: 20 GB.
+* Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 8 cores.
 
 
 
