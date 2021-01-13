@@ -9,7 +9,7 @@ The wiki includes five parts:
 
 
 # Performance Comparison 
-========================
+
 To examine our implementation in this project we had to test and compare our project to two other implementations:
 1. Our previous project whose goal in the first part was to implement a weighted directed graph in Java[1].
 2. NetworkX implementation[2].
@@ -40,10 +40,9 @@ The generator makes six bar chart tables that visualize the data.
 
 ## Tested on:
 
-OS: Microsoft Windows 10 pro
-RAM Memory: 8GB
-Processor: Intel(R) Core(TM) i7
-
+* OS: Microsoft Windows 10 pro
+* RAM Memory: 8GB
+* Processor: Intel(R) Core(TM) i7
 
 
 
