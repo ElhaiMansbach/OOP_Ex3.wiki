@@ -38,6 +38,23 @@ The generator makes six bar chart tables that visualize the data.
 
 ### Conclusions:
 
+##### Shortest path:
+* The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
+but shows average results in the bigger graphs.
+* The java implementation shows the worse results in the small graphs, but improves in the bigger graphs.
+
+
+##### Connected component:
+* The java implemtaion has a little adavtage over python.
+
+##### Connected components:
+* NetworkX is the most efficient implementation to find the connected components in the graph.
+* In the small graphs (not more than 1,000 vertices and 8,000 edges) the python implementation is more efficient than java,
+but in the bigger graphs, java is more efficient.
+
+
+
+
 ### Tested on:
 
 * OS: Microsoft Windows 10 pro 64 bit.
