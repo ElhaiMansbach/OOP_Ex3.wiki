@@ -42,7 +42,7 @@ The generator makes six-bar chart tables that visualize the data.
 ### Results Table:
 | Networkx | Python | Java |
 Function: Shortest graph
-|0.0|0.0|0.0024046|
+| 0.0 | 0.0 | 0.0024046 |
 |0.0009624958038330078|0.0|0.0020393|
 |0.008944988250732422|0.007978439331054688|0.0286995|
 |0.09376382827758789|0.1531062126159668|0.3990609|
