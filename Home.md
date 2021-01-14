@@ -65,7 +65,7 @@ but in the bigger graphs, java is more efficient.
 * Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 8 cores.
 
 
-### References :books::
+### References :books: :
 1. https://github.com/Lioo7/OOP_Ex2-Pokmon_game
 2. https://networkx.org/
 3. https://matplotlib.org/
