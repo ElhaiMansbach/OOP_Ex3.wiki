@@ -1,7 +1,5 @@
 ## Welcome to the OOP_Ex3 wiki!
 
-![](https://media1.tenor.com/images/ac9cf136a3c0f857e436c32561e9b6e8/tenor.gif?itemid=16957606)
-
 ### The wiki includes five parts:
 1. Home - Here you can read about the performance of this project compare to other projects.
 2. NodeData - There you can read about the NodeData class and learn how to use its functions.
@@ -64,9 +62,9 @@ but in the bigger graphs, java is more efficient.
 * Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 8 cores.
 
 
-
-
 ### References:
 1. https://github.com/Lioo7/OOP_Ex2-Pokmon_game
 2. https://networkx.org/
 3. https://matplotlib.org/
+
+![](https://media1.tenor.com/images/ac9cf136a3c0f857e436c32561e9b6e8/tenor.gif?itemid=16957606)
