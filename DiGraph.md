@@ -1,6 +1,8 @@
-This class represents a directional weighted graph.<br/>
+This class represents a directional weighted graph[1].<br/>
 It supports over 10^6 vertices, with an average degree of 10.<br/>
 The nodes and the edges are implemented in a data structure – Dictionary.<br/>
+
+![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Directed_acyclic_graph_2.svg/1024px-Directed_acyclic_graph_2.svg.png)
 
 ## Class objects:
 
@@ -28,3 +30,5 @@ The nodes and the edges are implemented in a data structure – Dictionary.<br/>
 | remove_node | Removes a node from the graph |
 | remove_edge | Removes an edge from the graph |
 
+## Source:
+ * https://en.wikipedia.org/wiki/Directed_graph
