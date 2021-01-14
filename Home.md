@@ -66,7 +66,7 @@ The generator makes six-bar chart tables that visualize the data.
 
 
 
-### Data analysis:bookmark_tabs:	:
+### Data analysis  :bookmark_tabs: :
 
 ##### Shortest path:
 * The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
