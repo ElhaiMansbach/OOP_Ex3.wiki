@@ -28,6 +28,6 @@ This class represents the data of a node(vertex[1]) in a directed weighted graph
 | set_info | Sets the node's info |
 
 
- ## Sources:
+ ## Source:
 
 * https://en.wikipedia.org/wiki/Vertex_(geometry)
