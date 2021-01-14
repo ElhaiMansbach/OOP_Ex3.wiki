@@ -41,7 +41,7 @@ The generator makes six-bar chart tables that visualize the data.
 
 ### Results Table :scroll:	:
 | Graph number | Networkx | Python | Java |
-| -- | :---: | --- | --- |
+| :---:  | :---: | :---: | :---:  |
 Function: Shortest graph
 |1|9.72747802734375e-06|0.0|0.0024046|
 |2|0.0007428646087646485|0.0007552623748779297|0.0020393|
