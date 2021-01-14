@@ -16,6 +16,8 @@ The Graph_Algo object contains a graph to activate the algorithms:**<br/>
 | is_numeric | The method gets a string and checks if it contains a number |
 | bfs | Returns a set of src binding components |
 
+## plot_graph illustration:
+ ![](https://i.ibb.co/q19SNw3/G1.png)
 
 ## About the algorithms:
  
