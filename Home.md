@@ -11,7 +11,8 @@
 
 
 
-# Performance Comparison :hourglass_flowing_sand:	
+# Performance Comparison 
+![](https://d2gg6r00gcsudy.cloudfront.net/img/f/charts.jpg)                      	
 
 To examine our implementation in this project we had to test and compare our project to two other implementations:
 1. Our previous project whose goal in the first part was to implement a weighted directed graph in Java[1].
@@ -34,11 +35,11 @@ Then all the data that we collected moved automatically to the chart generator t
 The generator makes six bar chart tables that visualize the data.
 
 
-### Results:
+### Results :hourglass_flowing_sand::
 
 ![image](https://user-images.githubusercontent.com/74247437/104635832-20864980-56ab-11eb-9792-1c7203eb31a0.png)
 
-### Conclusions:
+### Conclusions :bookmark_tabs:	:
 
 ##### Shortest path:
 * The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
@@ -57,14 +58,14 @@ but in the bigger graphs, java is more efficient.
 
 
 
-### Tested on:
+### Tested on :desktop_computer::
 
 * OS: Microsoft Windows 10 pro 64 bit.
 * RAM Memory: 20 GB.
 * Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 8 cores.
 
 
-### References:
+### References :books::
 1. https://github.com/Lioo7/OOP_Ex2-Pokmon_game
 2. https://networkx.org/
 3. https://matplotlib.org/
