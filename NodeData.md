@@ -10,7 +10,8 @@ This class represents the data of a node(vertex) in a directed weighted graph.
 | tag | Used for the Dijkstra algorithm to mark a node that has been visited |
 | info | Used for the Dijkstra algorithm to contain the path till that node |
 
-Class functions:
+
+## Class functions:
 
 | function | Description |
 | --- | --- |
