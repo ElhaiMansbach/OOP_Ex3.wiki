@@ -90,8 +90,11 @@ The generator makes six-bar chart tables that visualize the data.
 ### Conclusions :trophy::
 To summarize the most efficient implementation is the NetworkX after it showed the best results in 2 of the 3 functions.
 The Java implementation took second place thanks to its advantage in the Connected components test.
+
 :1st_place_medal: NetworkX 
+
 :2nd_place_medal: Java 
+
 :3rd_place_medal: Python
 
 ### Tested on :desktop_computer::
