@@ -87,7 +87,7 @@ In the big graphs (with more than 1,000 vertices and 8,000 edges) the python imp
 * :2nd_place_medal: Java - 1.955 sec.
 * :3rd_place_medal: Python - 28.383 sec.
 
-### Conclusion :trophy::
+### Conclusions :trophy::
 To summarize the most efficient implementation is the NetworkX after it showed the best results in 2 of the 3 functions.
 The Java implementation took second place thanks to its advantage in the Connected components test.
 * :1st_place_medal: NetworkX 
