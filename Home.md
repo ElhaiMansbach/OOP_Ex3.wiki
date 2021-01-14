@@ -1,5 +1,7 @@
 ## Welcome to the OOP_Ex3 wiki!
 
+![](https://media1.tenor.com/images/ac9cf136a3c0f857e436c32561e9b6e8/tenor.gif?itemid=16957606)
+
 ### The wiki includes five parts:
 1. Home - Here you can read about the performance of this project compare to other projects.
 2. NodeData - There you can read about the NodeData class and learn how to use its functions.
