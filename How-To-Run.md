@@ -7,5 +7,6 @@ https://github.com/ElhaiMansbach/OOP_Ex3.git
 3. Open the project on your computer.
 4. Run OOP_Ex3-main.zip
 5. Install the library "matplotlib" through your cmd/terminal using these commands:
-- Install numpy       |version: 3.3.3
-- Install matplotlib  |version 1.19.5
+   - Install numpy       |version: 3.3.3
+   - Install matplotlib  |version 1.19.5
+6. Enjoy our project :)
