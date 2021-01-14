@@ -19,7 +19,7 @@ The Graph_Algo object contains a graph to activate the algorithms:**<br/>
 
 ## About the algorithms:
  
-### Dijkstra**<br/>
+### Dijkstra
 Dijkstra's[1] algorithm is an algorithm for finding the shortest paths between nodes in a graph.
 For a given source node in the graph, the algorithm finds the shortest path between that node and every other.
 
