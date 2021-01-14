@@ -2,7 +2,7 @@ This class represents a directional weighted graph[1].<br/>
 It supports over 10^6 vertices, with an average degree of 10.<br/>
 The nodes and the edges are implemented in a data structure – Dictionary.<br/>
 
-![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Directed_acyclic_graph_2.svg/1024px-Directed_acyclic_graph_2.svg.png)
+![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/4-tournament.svg/800px-4-tournament.svg.png)
 
 ## Class objects:
 
