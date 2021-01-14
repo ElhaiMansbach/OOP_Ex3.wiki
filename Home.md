@@ -5,7 +5,7 @@
 2. NodeData - There you can read about the NodeData class and learn how to use its functions.
 3. DiGraph - There you can read about the DiGraph class and learn how to use its functions.
 4. GraphAlgo - There you can read about the GraphAlgo class and learn how to use its functions.
-5. How To Run - There you can read how to install the libraries and run the project on your own PC.
+5. How To Run - There you can read how to install the libraries and run the project on your computer.
 
 
 
