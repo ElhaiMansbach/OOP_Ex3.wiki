@@ -1,7 +1,5 @@
 This class represents the data of a node(vertex[1]) in a directed weighted graph.
 
-![alt text](https://i.ibb.co/MpFkXKD/LOGO-1.jpg)
-
 ![](https://www.montereyinstitute.org/courses/DevelopmentalMath/COURSE_TEXT2_RESOURCE/U19_L1_T3_text_final_3_files/image001.gif)
 
 
