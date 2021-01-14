@@ -11,7 +11,7 @@
 
 
 
-# Performance Comparison 
+# Performance Comparison :hourglass_flowing_sand:	
 
 To examine our implementation in this project we had to test and compare our project to two other implementations:
 1. Our previous project whose goal in the first part was to implement a weighted directed graph in Java[1].
