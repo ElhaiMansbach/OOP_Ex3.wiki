@@ -34,12 +34,9 @@ The generator makes six bar chart tables that visualize the data.
 
 ### Results:
 
-![image](https://user-images.githubusercontent.com/74247437/104609911-38020a00-568c-11eb-80e4-2b5dccd5e187.png)
-
-
+![image](https://user-images.githubusercontent.com/74247437/104635832-20864980-56ab-11eb-9792-1c7203eb31a0.png)
 
 ### Conclusions:
-
 
 ### Tested on:
 
