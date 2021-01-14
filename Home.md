@@ -32,23 +32,47 @@ To examine our implementation in this project we had to test and compare our pro
 We loaded six different graphs in JSON format from the data directory and tested those three functions multiple times
 on random inputs, then we calculated the average result of each function of each implementation.
 Then all the data that we collected moved automatically to the chart generator that we built(using matplotlib library[3]).
-The generator makes six bar chart tables that visualize the data.
+The generator makes six-bar chart tables that visualize the data.
 
 
 ### Results :hourglass_flowing_sand::
 
 ![image](https://user-images.githubusercontent.com/74247437/104635832-20864980-56ab-11eb-9792-1c7203eb31a0.png)
 
+### Results Table:
+| Networkx | Python | Java |
+Function: Shortest graph
+|0.0|0.0|0.0024046|
+|0.0009624958038330078|0.0|0.0020393|
+|0.008944988250732422|0.007978439331054688|0.0286995|
+|0.09376382827758789|0.1531062126159668|0.3990609|
+|0.37145543098449707|0.4398653507232666|0.5003517|
+|0.2762610912322998|0.5245921611785889|0.2987889|
+Function: Connected component
+|0.0|0.0|0.0001906|
+|0.0|0.0|0.000615|
+|0.0|0.0019638538360595703|0.0005584|
+|0.0|0.052860260009765625|0.0255793|
+|0.0|0.11720013618469238|0.0330737|
+|0.0|0.19996023178100586|0.0009482|
+Function: Connected components
+|0.0|0.0|0.0001255|
+|0.0|0.0|0.00016747|
+|0.0009942054748535156|0.009970426559448242|0.0255405|
+|0.002542734146118164|1.3879525661468506|0.2244528|
+|0.014961719512939453|10.360227823257446|0.757112|
+|0.03989291191101074|29.009015321731567|0.9485512|
+
 ### Conclusions :bookmark_tabs:	:
 
 ##### Shortest path:
 * The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
 but shows average results in the bigger graphs.
-* The java implementation shows the worse results in the small graphs, but improves in the bigger graphs.
+* The java implementation shows the worse results in the small graphs but improves in the bigger graphs.
 
 
 ##### Connected component:
-* The java implemtaion has a little adavtage over python.
+* The java implementation has a little advantage over python.
 
 ##### Connected components:
 * NetworkX is the most efficient implementation to find the connected components in the graph.
