@@ -40,23 +40,23 @@ The generator makes six-bar chart tables that visualize the data.
 ![image](https://user-images.githubusercontent.com/74247437/104653474-5505ff80-56c3-11eb-8e74-03076ba22759.png)
 
 ### Results Table :scroll:	:
-| ###**Graph number** | ### **Networkx** | ### **Python** | ### **Java** |
+| **Graph number** | **Networkx** | **Python** | **Java** |
 | :---:  | :---: | :---: | :---: |
-Function: Shortest graph
+**Function: Shortest graph**
 |1|9.72747802734375e-06|0.0|0.0024046|
 |2|0.0007428646087646485|0.0007552623748779297|0.0020393|
 |3|0.005021333694458008|0.00932469367980957|0.0286995|
 |4|0.08763518333435058|0.11620373725891113|0.3990609|
 |5|0.18341240882873536|0.28987560272216795|0.5003517|
 |6|0.39250407218933103|0.5135819911956787|0.2987889|
-Function: Connected component
+**Function: Connected component**
 |1|---|0.0002090930938720703|0.0001906|
 |2|---|0.00022492408752441406|0.000615|
 |3|---|0.002910757064819336|0.0005584|
 |4|---|0.04917502403259277|0.0255793|
 |5|---|0.11682829856872559|0.0330737|
 |6|---|0.19282979965209962|0.0009482|
-Function: Connected components
+**Function: Connected components**
 |1|0.0|0.0|0.0001255|
 |2|0.0002048015594482422|0.00019288063049316406|0.00016747|
 |3|0.0010515689849853516|0.010731363296508789|0.0255405|
@@ -66,7 +66,7 @@ Function: Connected components
 
 
 
-### Conclusions :bookmark_tabs:	:
+### Data analysis:bookmark_tabs:	:
 
 ##### Shortest path:
 * The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
@@ -82,7 +82,7 @@ but shows average results in the bigger graphs.
 * In the small graphs (not more than 1,000 vertices and 8,000 edges) the python implementation is more efficient than java,
 but in the bigger graphs, java is more efficient.
 
-
+### Conclusions:
 
 
 ### Tested on :desktop_computer::
