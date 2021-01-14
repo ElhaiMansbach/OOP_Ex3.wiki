@@ -37,7 +37,7 @@ The generator makes six-bar chart tables that visualize the data.
 
 ### Results :hourglass_flowing_sand::
 
-![image](https://user-images.githubusercontent.com/74247437/104635832-20864980-56ab-11eb-9792-1c7203eb31a0.png)
+![image](https://user-images.githubusercontent.com/74247437/104653474-5505ff80-56c3-11eb-8e74-03076ba22759.png)
 
 ### Results Table:
 | Networkx | Python | Java |
