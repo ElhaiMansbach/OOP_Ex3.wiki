@@ -13,7 +13,7 @@ This class represents the data of a node(vertex) in a directed weighted graph.
 
 ## Class functions:
 
-| function | Description |
+| Function | Description |
 | --- | --- |
 | get_key | Returns the node's key |
 | get_pos | Returns the node's position |
