@@ -1,4 +1,9 @@
-This class represents the data of a node(vertex) in a directed weighted graph.
+This class represents the data of a node(vertex[1]) in a directed weighted graph.
+
+![alt text](https://i.ibb.co/MpFkXKD/LOGO-1.jpg)
+
+![](https://www.montereyinstitute.org/courses/DevelopmentalMath/COURSE_TEXT2_RESOURCE/U19_L1_T3_text_final_3_files/image001.gif)
+
 
 ## Class objects:
 
@@ -23,3 +28,8 @@ This class represents the data of a node(vertex) in a directed weighted graph.
 | set_tag | Sets the node's tag |
 | get_info | Returns the node's info |
 | set_info | Sets the node's info |
+
+
+ ## Sources ##
+
+* https://en.wikipedia.org/wiki/Vertex_(geometry)
