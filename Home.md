@@ -69,21 +69,30 @@ The generator makes six-bar chart tables that visualize the data.
 ### Data analysis  :bookmark_tabs: :
 
 ##### Shortest path:
-* The python implementation gives a knockout in the smaller graphs(not more than 100 vertices and 800 edges)
-but shows average results in the bigger graphs.
+* The NetworkX has a little advantage over python with a total run time of 0.669 compared to 0.929 seconds.
 * The java implementation shows the worse results in the small graphs but improves in the bigger graphs.
-
+:1st_place_medal: NetworkX - 0.669 sec.
+:2nd_place_medal: Python - 0.929 sec.
+:3rd_place_medal: Java - 1.231 sec.
 
 ##### Connected component:
-* The java implementation has a little advantage over python.
+* The java implementation has a little advantage over python with a total run time of 0.060 compared to 0.362 seconds.
+:1st_place_medal: Java - 0.060 sec.
+:2nd_place_medal: Python - 0.362 sec.
 
 ##### Connected components:
 * NetworkX is the most efficient implementation to find the connected components in the graph.
-* In the small graphs (not more than 1,000 vertices and 8,000 edges) the python implementation is more efficient than java,
-but in the bigger graphs, java is more efficient.
+* In the big graphs (with more than 1,000 vertices and 8,000 edges) the python implementation shows the worst results. 
+:1st_place_medal: NetworkX - 0.058 sec.
+:2nd_place_medal: Java - 1.955 sec.
+:3rd_place_medal: Python - 28.383 sec.
 
-### Conclusions:
-
+### Conclusions :trophy::
+To summarize the most efficient implementation is the NetworkX after it showed the best results in 2 of the 3 functions.
+The Java implementation took second place thanks to its advantage in the Connected components test.
+:1st_place_medal: NetworkX 
+:2nd_place_medal: Java 
+:3rd_place_medal: Python
 
 ### Tested on :desktop_computer::
 
