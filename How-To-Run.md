@@ -9,4 +9,5 @@ https://github.com/ElhaiMansbach/OOP_Ex3.git
 5. Install the library matplotlib by following the installation guide below:
 
 https://matplotlib.org/users/installing.html#id7
+
 6. Enjoy our project :)
