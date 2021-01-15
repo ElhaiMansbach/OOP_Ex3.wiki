@@ -98,7 +98,7 @@ The Java implementation took second place thanks to its advantage in the Connect
 
 * OS: Microsoft Windows 10 pro 64 bit.
 * RAM Memory: 20 GB.
-* Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 8 cores.
+* Processor: Intel(R) Core(TM) i7-85500U @ 1.8GHz, 4 cores.
 
 
 ### References :books: :
