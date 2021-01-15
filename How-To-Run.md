@@ -6,8 +6,6 @@ https://github.com/ElhaiMansbach/OOP_Ex3.git
 ![alt text](https://i.ibb.co/D16htqf/RUN.png)
 3. Open the project on your computer.
 4. Run OOP_Ex3-main.zip
-5. Install the library matplotlib by following the installation guide below:
-
-https://matplotlib.org/users/installing.html#id7
-
+5. Install the library matplotlib by following the [installation guide](https://matplotlib.org/users/installing.html#id7
+)installation guide.
 6. Enjoy our project :)
