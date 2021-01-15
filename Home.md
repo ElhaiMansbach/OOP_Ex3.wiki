@@ -40,7 +40,7 @@ The generator makes six-bar chart tables that visualize the data.
 ![image](https://user-images.githubusercontent.com/74247437/104653474-5505ff80-56c3-11eb-8e74-03076ba22759.png)
 
 ### Results Table :scroll:	:
-| **Graph number\implementation** | **Networkx** | **Python** | **Java** |
+| **Graph number\Implementation** | **Networkx** | **Python** | **Java** |
 | :---:  | :---: | :---: | :---: |
 **Function: Shortest graph**
 |1|9.72747802734375e-06|0.0|0.0024046|
